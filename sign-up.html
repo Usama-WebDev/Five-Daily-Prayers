@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Account</title>
+    <style>
+        *{margin: 0; padding: 0;}
+        .container{align-items: center;}
+        .header{text-align: center; margin: 1%;padding: 2%;}
+        .card{width: 50%; height: fit-content; align-items: center; background-color: rgba(24, 240, 255, 0.295); 
+            margin-left: 25%; padding: 10px; }
+        .subheader{ text-align: center; font-family: Verdana, Geneva, Tahoma, sans-serif;}
+        .signUp-page{margin-left: 10%; padding: 2%; display: flex; flex-direction: column; justify-content: center;}
+        label{font-family: 'Lucida Sans'; font-size: 14px; font-weight: lighter; max-width: 30%; margin-right: 30%;}
+        input{margin-left: 30%; padding: 2%; margin: 2%; cursor: pointer; }
+        .checkbox{margin-left: 0;padding: 0; font-size: small; font-weight: lighter; text-align: left; justify-content: left;}
+        .confirm{margin: 0;}
+        .signUP-btn{ text-align: center; cursor: pointer; border-radius: 5px; width: 15%; padding: 2%; margin-left: 40%;}
+        .signUP-btn:hover{background-color: blue; padding: 2%; font-size: larger; font-weight: bold; color: white; }
+        .login{text-align: right; font-size: x-small;}
+    </style>
+</head>
+<body>
+     <div class="container">
+        <h2 class="header">SignUp Page</h2>
+        <div class="card">
+            <h3 class="subheader">Create Your Account Here!</h3>
+            <p class="error" style="color: red; text-align: center;"></p>
+            <form class="signUp-page">
+                <label>Full Name:</label>
+                <input type="text" class="username" placeholder="Enter your Full Name here!" required>
+                <label>Email:</label>
+                <input type="email" class="email" placeholder="Enter your email here!" required>
+                <label>Password:</label>
+                <input type="password" class="password" placeholder="Create your password here!" required>
+                <label>Confirm the password:</label>
+                <input type="password" class="password-confirmation" placeholder="Confirm yor password!" required>
+               
+                <button type="submit" class="signUP-btn">Create</button>
+            </form>
+                <p class="login">You don't have an account? <a href="login.html">Login Here!</a></p>
+        </div>
+
+        <script>
+            let button=document.querySelector(".signUP-btn")
+            let password=document.querySelector(".password")
+            let confirmPassword=document.querySelector(".password-confirmation")
+            let name =document.querySelector(".username")
+            let email =document.querySelector(".email")
+
+                
+                button.addEventListener("click", function(e){
+                    e.preventDefault(); //stop page from loading
+
+                    //alert only here, when user clicks
+                    if(name.value === "" || password.value === "" || email.value === "" || confirmPassword.value === ""){
+                    alert("Please, fill out all field!")
+                    return;
+                }
+                   
+                //to confirm that the passwod is matched
+                if(confirmPassword.value === password.value){
+
+                    //save user details in the browser notebook
+                    localStorage.setItem("savedName", name.value)
+                    localStorage.setItem("savedEmail", email.value)
+                    localStorage.setItem("savedPassword", password.value)
+
+                    alert("Hi " + name.value +  ",You have registered successifully!")
+                    window.location.href="login.html";
+                }else{
+                    alert("Password did't matched!")  
+                }
+                })
+        </script>
+    </div>
+</body>
+</html>

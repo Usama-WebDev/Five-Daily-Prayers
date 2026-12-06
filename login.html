@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login Page</title>
+</head>
+<body>
+    <div class="container">
+        <h2 class="header">User Login Page</h2>
+        <div class="card">
+            <h3 class="details">Enter your login details here!</h3>
+            <p class="error" style="color: red; text-align: center;"></p>
+            <form class="login-form">
+                <label>Email:</label>
+                <input type="email" id="loginEmail" class="email" placeholder="Enter your email here!">
+                <label>Password:</label>
+                <input type="password" id="loginPassword" class="password" placeholder="Enter your password here!">
+                
+                <label class="checkbox">
+                <input type="checkbox" class="confirm"> I confirmed that all my details are correct!
+                </label>
+                <button type="submit" id="login-btn" class="login-btn">Login</button>
+            </form>
+                <p class="sign-up">You don't have an account? <a href="sign-up.html">Register now!</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

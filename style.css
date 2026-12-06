@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header{
+    text-align: center;
+    padding: 2%;
+    margin: 2%;
+}
+
+.details{
+    text-align: center;
+    padding: 2%;
+    margin: 0;
+}
+
+.card{
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 2%;
+    border: 1;
+    border-color: black;
+    border-width: 1;
+    border-radius: 5px;
+    background-color: bisque;
+    align-items: center;
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    margin: 2%;
+    justify-content: left;
+    margin-left: 10%;
+}
+
+label{
+    padding: 2%;
+    margin-top: 2%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.checkbox{
+    font-size: small;
+    font-weight: lighter;
+}
+
+input{
+    padding: 1%;
+    max-width: 80%;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size:large;
+}
+
+.login-btn{
+    width: 20%;
+    padding: 10px;
+    margin: 1%;
+    margin-right: 50%;
+    margin-left: 33%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.login-btn:hover{
+    background-color: aqua;
+    font-size: larger;
+}
+
+.sign-up{
+    text-align: right;
+    font-size: smaller;
+}
